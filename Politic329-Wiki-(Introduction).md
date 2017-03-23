@@ -1,4 +1,3 @@
-# Politic329 Wiki Page
 ## Team Members:
 
 ## Models: Politicians, States, Positions
