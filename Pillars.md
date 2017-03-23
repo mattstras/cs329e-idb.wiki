@@ -7,4 +7,6 @@ The states page provides a table of multiple states with information on the capi
 ## Positions:
 The positions page provides a table of various political positions, providing information on term length, number of reelections (term limits), branch of government, and average annual salary. From here, the user can click on each position to go to the individual pages for each position. This shows more details about each position and examples (with links) of politicians that hold each position. From the Positions page or any of the instance pages, the use can easily navigate to the home page, about page, or any of the pillar pages with the navigation bar at the top of the page.
 
+### Flow Diagram:
+Here is a diagram showing the paths the user can take in between the separate web pages and how they link between one another.
 ![](https://github.com/mattstras/mattstras.github.io/blob/master/images/diagram.png)
