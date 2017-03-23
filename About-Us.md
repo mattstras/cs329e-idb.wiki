@@ -1,0 +1,1 @@
+This is a page that introduces our team name, basic stats, the tool we used, and all the group members. The following link will lead you to the html page that shows each member's name, photo, bio, and responsibilities.<http://politic329.me/about.html>.   
