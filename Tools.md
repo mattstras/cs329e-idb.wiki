@@ -1,13 +1,22 @@
 Here we will go a bit into detail on the various tools we used to help develop our site.
 
 ### CSS:
-We implemented an external CSS file to format various elements of our site design including the nav bar and the tables used on various pages. By doing so, we were able to create a consistent design on these elements for the whole of our site by linking the CSS file.
+We implemented an external CSS file to format various elements of our site design including the nav bar and the tables used on various pages. By doing so, we were able to create a consistent design on these elements for the whole of our site by linking the CSS file. Linking of the css file is done using a simple line of code:
+
+`<link rel="stylesheet" type="text/css" href="style.css">`
+
+We used properties such as height, background-color, padding, border-collapse to help format the tables and find a style that fit with the style of the site. On each page we used a navigation bar that used the id nav referenced in the style.css file using properties such as height, padding, and text-decoration to help create the style of our nav bar and easily link it to all of our pages.
+
+Various other css implementations were used on a page by page basis to allow for more specific formatting, such as allowing the maps on the states pages to float to the right of the information and give nice breathing room in between.
 
 ### Javascript:
-We used javascript to implement back buttons on the individual about us pages to allow navigation to and from the description pages.
+We used javascript to implement back buttons on the individual about us pages to allow navigation to and from the description pages. This prevents the user from hitting a dead end on these pages and allows them a built in way to go back to the about us page.
 
 ### Various:
-On the individual state pages, we embedded google maps using an iframe and code provided by google allowing us to display interactive maps of the states. Free api keys from google were required to access this feature.
+On the individual state pages, we embedded google maps using an iframe and code provided by google allowing us to display interactive maps of the states. This allows a bit more freedom and information versus just posting a static image of a map. Free api keys from google were required to enable this feature and they have a limit of being accessed 25,000 times per day, which shouldn't be an issue for this project. The code for embedded google maps is found below. The code is the same for each of the pages only differing in place_id and key.
+
+`<iframe width="600" height="450" frameborder="0" style="border:0" src="https://www.google.com/maps/embed/v1/place?q=place_id:ChIJr-OEkw_0qFIR1kmG-LjV1fI&key=AIzaSyBZvVXoeKS4TPt-Kw051bdD9hMuMX8DKBY" allowfullscreen></iframe>`
+
 
 On the splash page, we include an RSS reader which displays recent news in politics from five sources; Reuters, CNN, NBC News, and FOX News. The RSS reader has links to external pages which, when clicked, open in a separate tab. The RSS reader comes from Feedwind.
 
