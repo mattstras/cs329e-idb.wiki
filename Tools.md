@@ -9,7 +9,7 @@ We used javascript to implement back buttons on the individual about us pages to
 ### Various:
 On the individual state pages, we embedded google maps using an iframe and code provided by google allowing us to display interactive maps of the states. Free api keys from google were required to access this feature.
 
-(news feed description)
+On the splash page, we include an RSS reader which displays recent news in politics from five sources; Reuters, CNN, NBC News, and FOX News. The RSS reader has links to external pages which, when clicked, open in a separate tab. The RSS reader comes from Feedwind.
 
 ### Html:
 We implemented the detail on each website page with html language code. We format various elements of our website including heading, paragraph, image, content alignment, link, table, background color and size of the content.  
