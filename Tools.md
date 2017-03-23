@@ -11,5 +11,5 @@ On the individual state pages, we embedded google maps using an iframe and code 
 
 (news feed description)
 
-Html:
+###Html:
 We implemented the detail on each website page with html language code. We format various elements of our website including heading, paragraph, image, content alignment, link, table, background color and size of the content.  
