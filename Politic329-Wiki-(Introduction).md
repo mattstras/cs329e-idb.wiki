@@ -1,4 +1,4 @@
-## Team Members:Alan Morales, Chien Chih Huang, Matthew Strasburg, Matthew Larsen, Richard Seifert
+## Team Members: Alan Morales, Chien Chih Huang, Matthew Strasburg, Matthew Larsen, Richard Seifert
 
 ## Models: Politicians, States, Positions
 
