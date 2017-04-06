@@ -22,3 +22,5 @@ On the splash page, we include an RSS reader which displays recent news in polit
 
 ### Html:
 We implemented the detail on each website page with html language code. We format various elements of our website including heading, paragraph, image, content alignment, link, table, background color and size of the content.  
+
+### Bootstrap:
