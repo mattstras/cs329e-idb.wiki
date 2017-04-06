@@ -28,7 +28,7 @@ The navigation bar of the website is implemented using Bootstrap. Bootstrap offe
 
 The code used to link to external Bootstrap open source CSS style sheet and JavaScript files is shown below:
 
-<!-- Latest compiled and minified CSS -->
+`<!-- Latest compiled and minified CSS -->
 <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">
 
 <!-- jQuery library -->
