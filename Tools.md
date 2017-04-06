@@ -21,7 +21,7 @@ On the individual state pages, we embedded google maps using an iframe and code 
 On the splash page, we include an RSS reader which displays recent news in politics from five sources; Reuters, CNN, NBC News, and FOX News. The RSS reader has links to external pages which, when clicked, open in a separate tab. The RSS reader comes from Feedwind.
 
 ### Html:
-We implemented the detail on each website page with html language code. We format various elements of our website including heading, paragraph, image, content alignment, link, table, background color and size of the content.  
+We implemented the detail on each website page with html language code. We format various elements of our website including heading, paragraph, image, content alignment, link, table, background color and size of the content. HTML is what provides the basic structure to the website. The HTML determines where elements appear and in what order they appear.
 
 ### Bootstrap:
-The navigation bar of the website is implemented using Bootstrap. Bootstrap offers HTML, CSS, and JavaScript templates for things like buttons, dropdown menus, navigation bars, and much more. To implement our navigation bar, we used the html template and linked to the external Bootstrap CSS stylesheet and JavaScript.
+The navigation bar of the website is implemented using Bootstrap. Bootstrap offers HTML, CSS, and JavaScript templates for things like buttons, dropdown menus, navigation bars, and much more. To implement our navigation bar, we used the html template and linked to the external Bootstrap CSS stylesheet and JavaScript. We chose to use the navbar-default navigation bar style. Individual buttons have the nav-pills style and, depending on which page you are on, one of the buttons is given the class "active", which is interpreted by the Bootstrap CSS stylesheet and that button is styled as a colored box with rounded edges.
