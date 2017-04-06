@@ -25,3 +25,14 @@ We implemented the detail on each website page with html language code. We forma
 
 ### Bootstrap:
 The navigation bar of the website is implemented using Bootstrap. Bootstrap offers HTML, CSS, and JavaScript templates for things like buttons, dropdown menus, navigation bars, and much more. To implement our navigation bar, we used the html template and linked to the external Bootstrap CSS stylesheet and JavaScript. We chose to use the navbar-default navigation bar style. Individual buttons have the nav-pills style and, depending on which page you are on, one of the buttons is given the class "active", which is interpreted by the Bootstrap CSS stylesheet and that button is styled as a colored box with rounded edges.
+
+The code used to link to external Bootstrap open source CSS style sheet and JavaScript files is shown below:
+
+        `<!-- Latest compiled and minified CSS -->
+	<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">
+
+	<!-- jQuery library -->
+	<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.2.0/jquery.min.js"></script>
+
+	<!-- Latest compiled JavaScript -->
+	<script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js"></script>`
