@@ -38,7 +38,7 @@ The code used to link to external Bootstrap open source CSS style sheet and Java
 `<script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js"></script>`
 
 ### Flask:
-Flask is a web framework. It means provides us with tools, libraries, and technologies that allow us to build a web application.  
+Flask is a web framework. It provides us with tools, libraries, and technologies that allow us to build a web application.  
 
 ### Digital Ocean:
 Digital Ocean provide a sever to host/store custom website that is created by the users. After the initialization of the setting on digital ocean, we can directly access to the server on digital ocean and edit our webpage file. 
