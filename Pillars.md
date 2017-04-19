@@ -9,4 +9,4 @@ The positions page provides a table of various political positions, providing in
 
 ### Flow Diagram:
 Here is a diagram showing the paths the user can take in between the separate web pages and how they link between one another.
-![](https://github.com/mattstras/mattstras.github.io/blob/master/images/diagram.png)
+![](https://github.com/mattstras/mattstras.github.io/blob/master/static/images/diagram.png)
