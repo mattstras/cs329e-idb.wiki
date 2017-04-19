@@ -48,7 +48,6 @@ Flask is a web framework. It provides us with tools, libraries, and technologies
   
 
 ### Digital Ocean:
-Digital Ocean provide a sever to host/store custom website that is created by the users. After the initialization of the setting on digital ocean, we can directly access to the server on digital ocean and edit our webpage file. 
-
+Digital Ocean provides a sever to host/store our custom website. Setting up the digital ocean server involved linking our GitHub repo and installing multiple packages such as apache2, wsgi, and virtual env. Using the virtual environment created on our server, we were able to run our python scripts remotely and bring our site online.
 
 
