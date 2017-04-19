@@ -41,6 +41,7 @@ The code used to link to external Bootstrap open source CSS style sheet and Java
 Flask is a web framework. It means provides us with tools, libraries, and technologies that allow us to build a web application.  
 
 ### Digital Ocean:
+Digital Ocean provide a sever to host/store custom website that is created by the users. After the initialization of the setting on digital ocean, we can directly access to the server on digital ocean and edit our webpage file. 
 
 ### Namecheap:
 Namecheap offers a domain for users to store their custom webpages. We use it to create a free domain to host the website we created and it also creates a url for us to get to that website. 
