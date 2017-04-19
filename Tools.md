@@ -36,3 +36,14 @@ The code used to link to external Bootstrap open source CSS style sheet and Java
 
 `<!-- Latest compiled JavaScript -->`
 `<script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js"></script>`
+
+### Flask:
+Flask is a web framework. It means provides us with tools, libraries, and technologies that allow us to build a web application.  
+
+### Digital Ocean:
+
+### Namecheap:
+Namecheap offers a domain for users to store their custom webpages. We use it to create a free domain to host the website we created and it also creates a url for us to get to that website. 
+
+
+
