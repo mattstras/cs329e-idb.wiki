@@ -1,6 +1,4 @@
 ## User Stories:
-(5 user stories, up to 3 sentences)
->> User story "As a user, I want..."
 
 1. As a user, I want to be able to sort tables to easily find the minimum and maximum values of a table.
     * Estimate: 3 hours
